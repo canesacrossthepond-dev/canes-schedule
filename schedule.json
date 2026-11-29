@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "team": "Miami Hurricanes",
-  "updated": "23 November 2026",
+  "updated": "29 November 2026",
   "games": [
     {
       "kickoff": "2026-09-04T21:00:00-04:00",
@@ -170,7 +170,11 @@
       "conference": "ACC",
       "venue": "Hard Rock Stadium · Miami Gardens, FL",
       "opponent_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500/103.png",
-      "tv": "ESPN"
+      "result": {
+        "outcome": "W",
+        "miami": 45,
+        "opponent": 11
+      }
     },
     {
       "kickoff": "2026-12-05T12:00:00-05:00",
