@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "team": "Miami Hurricanes",
-  "updated": "30 November 2026",
+  "updated": "2 December 2026",
   "games": [
     {
       "kickoff": "2026-09-04T21:00:00-04:00",
@@ -183,7 +183,8 @@
       "home_away": "neutral",
       "conference": "ACC Championship",
       "venue": "Bank of America Stadium · Charlotte, NC",
-      "opponent_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/154.png"
+      "opponent_logo": "https://a.espncdn.com/i/teamlogos/ncaa/500-dark/154.png",
+      "tv": "DAZN UK"
     }
   ]
 }
