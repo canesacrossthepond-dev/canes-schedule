@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "team": "Miami Hurricanes",
-  "updated": "31 December 2026",
+  "updated": "1 January 2027",
   "games": [
     {
       "kickoff": "2026-09-04T21:00:00-04:00",
@@ -216,7 +216,8 @@
         "outcome": "L",
         "miami": 18,
         "opponent": 35
-      }
+      },
+      "report_url": "https://canesacrossthepond.com/2027/01/01/miami-18-35-utah-2026-fiesta-bowl-cfp-match-report/"
     }
   ]
 }
